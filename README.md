@@ -55,6 +55,8 @@ Its purpose is to build a contextual exposure layer that can help identify indus
 
 The output should be interpreted as a **screening signal**, not as a complete financial risk model.
 
+→ [Explore the industrial exposure map](https://wrdvz.github.io/parallaxe-icpe-groundwater-exposure/)
+
 ---
 
 ### 3. Groundwater Risk Engine
@@ -71,6 +73,8 @@ The application is designed to help investors, insurers, lenders and due-diligen
 - understand why a site has been flagged
 
 The current focus is on building an explainable, search-first workflow rather than a complex GIS interface.
+
+→ [Open the Groundwater Risk Engine](https://parallaxe-groundwater-risk-engine.pages.dev/)
 
 ---
 
