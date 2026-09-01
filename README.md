@@ -84,7 +84,7 @@ Parallaxe also serves as a case study in product discovery and reasoning under u
 
 The full case study documents how the project evolved from an initial question to successive data-product hypotheses, prototypes and methodological revisions.
 
-→ [Download the Product Case Study (PDF)](...)
+→ [Download the Product Case Study (PDF, French)](...)
 
 ---
 
@@ -141,7 +141,7 @@ After working for five years on ESG data products for institutional investors, I
 
 **How do we turn complex, imperfect data into information robust enough to support a decision?**
 
-Parallaxe is my first hands-on exploration of that question through data, modelling and product discovery.
+Parallaxe is a hands-on exploration of that question through data, modelling and product discovery.
 
 ---
 
