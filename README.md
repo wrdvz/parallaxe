@@ -12,7 +12,7 @@ Rather than attempting to produce a definitive financial risk score, Parallaxe f
 
 **physical signal → exposure hypothesis → product prototype → learning**
 
-The project is designed around explicit assumptions, explainable indicators and progressive validation.
+The project is designed around explicit assumptions, explainable indicators and progressive testing.
 
 ---
 
@@ -75,6 +75,16 @@ The application is designed to help investors, insurers, lenders and due-diligen
 The current focus is on building an explainable, search-first workflow rather than a complex GIS interface.
 
 → [Open the Groundwater Risk Engine](https://parallaxe-groundwater-risk-engine.pages.dev/)
+
+---
+
+## Product case study
+
+Parallaxe also serves as a case study in product discovery and reasoning under uncertainty.
+
+The full case study documents how the project evolved from an initial question to successive data-product hypotheses, prototypes and methodological revisions.
+
+→ [Download the Product Case Study (PDF)](...)
 
 ---
 
