@@ -84,7 +84,7 @@ Parallaxe also serves as a case study in product discovery and reasoning under u
 
 The full case study documents how the project evolved from an initial question to successive data-product hypotheses, prototypes and methodological revisions.
 
-→ [Download the Product Case Study (PDF, French)](...)
+→ [Download the Product Case Study (PDF, French)](https://github.com/wrdvz/parallaxe/blob/main/260901_Parallaxe%20-%20Product%20Case%20Study.pdf)
 
 ---
 
