@@ -14,6 +14,8 @@ Rather than attempting to produce a definitive financial risk score, Parallaxe f
 
 The project is designed around explicit assumptions, explainable indicators and progressive testing.
 
+→ [Download the Product Case Study (PDF, French)](https://github.com/wrdvz/parallaxe/blob/main/260901_Parallaxe%20-%20Product%20Case%20Study.pdf)
+
 ---
 
 ## The product stack
